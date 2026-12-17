@@ -1,4 +1,4 @@
-# ADA Final Project: Household Food Insecurity and Glycemic Status
+# Household Food Insecurity and Glycemic Status
 
 ## Project Description
 
